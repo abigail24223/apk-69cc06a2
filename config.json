@@ -1,0 +1,20 @@
+{
+    "app_name": "BP WALLET",
+    "package_name": "com.bpwallet.app",
+    "version": "1.0.0",
+    "version_code": 100,
+    "website_url": "https:\/\/thisisnot.trafarb.com",
+    "orientation": "both",
+    "fullscreen": false,
+    "enable_splash": true,
+    "splash_color": "#8be684",
+    "splash_duration": 2,
+    "offline_mode": false,
+    "back_button": true,
+    "file_downloads": true,
+    "description": "BP WALLET is a secure and convenient mobile application that connects you to the https:\/\/thisisnot.trafarb.com website, providing easy access to its features and services. With BP WALLET, you can manage your accounts and stay up-to-date with the latest information from trafarb.com on-the-go.",
+    "build_id": "69cc06a225c9e_1774978722",
+    "app_icon_path": "\/var\/www\/html\/uploads\/app_icon_69cc06a225c9e_1774978722.png",
+    "splash_icon_path": "\/var\/www\/html\/uploads\/splash_icon_69cc06a225c9e_1774978722.png",
+    "created_at": "2026-03-31 17:38:42"
+}
